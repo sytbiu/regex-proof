@@ -1,5 +1,7 @@
 # regex-proof
 
+English | [简体中文](README.zh-CN.md)
+
 An MCP server (and command-line tool) that gives **exact, checked answers about regular
 expressions** in Python (`re`) and JavaScript (`RegExp`):
 
